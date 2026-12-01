@@ -15,7 +15,7 @@ A *Simple but Universal Theme*, Built for `Speed`, `Adaptability`, `Features` an
 - **NO FEATURE CREEP!** Includes `Git Checks`, `Execution Time`, and `Highlighting $ / # to Red for Errors`. ✅
 - **WORKS PERFECTLY** on ANY Garbage Terminal! ( Like `conhost.exe`) ! ✅
 
-Download Link : [Minima.omp.json](https://github.com/Chill-Astro/CAs-OMP-Themes/blob/main/Minima.omp.json)
+Download Link : [Minima.omp.json](https://github.com/Chill-Astro/Custom-OMP-Themes/blob/main/Minima.omp.json)
 
 ---
 
@@ -29,7 +29,7 @@ A *Modern, Minimal & Universal Theme*, Built for `Nerd Fonts`.
 - Handles **Root / Administrator** using `Lightning Bolt`! ✅
 - **NO FEATURE CREEP!** Includes `Git Checks`, and `Highlighting Chevron for Errors`. ✅
 
-Download Link : [Bubbly.omp.json](https://github.com/Chill-Astro/CAs-OMP-Themes/blob/main/Bubbly.omp.json)
+Download Link : [Bubbly.omp.json](https://github.com/Chill-Astro/Custom-OMP-Themes/blob/main/Bubbly.omp.json)
 
 ---
 
