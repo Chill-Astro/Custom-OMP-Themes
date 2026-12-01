@@ -1,18 +1,12 @@
-<div align="center">  
-    <img height="300" alt="Minama" src="https://github.com/user-attachments/assets/68699920-ad4c-4bcd-b662-b9e9a343a648" />
-      
-    
-**Minima** is a *Simple but Universal Theme* for [Oh My Posh!](https://github.com/jandedobbeleer/oh-my-posh), Built for `Speed`, `Adaptability`, `Features` and `Maximum Portability`.
-
-Made for ALL **Terminal Color Schemes**! In Demonstration, `Tokyo Night Storm` is Used.
-
-**Latest Version** : `v1.1`
-
-</div>
+### My Custom OMP Themes.
 
 ---
 
-## Key Features :
+# #1 Minima
+    
+A *Simple but Universal Theme*, Built for `Speed`, `Adaptability`, `Features` and `Maximum Portability`. 
+
+### Key Features :
 
 - **NO NEED for Nerd Font**! ✅
 - **Extremely Minimal and Fast!** ✅
@@ -21,73 +15,32 @@ Made for ALL **Terminal Color Schemes**! In Demonstration, `Tokyo Night Storm` i
 - **NO FEATURE CREEP!** Includes `Git Checks`, `Execution Time`, and `Highlighting $ / # to Red for Errors`. ✅
 - **WORKS PERFECTLY** on ANY Garbage Terminal! ( Like `conhost.exe`) ! ✅
 
+Download Link : [Minima.omp.json](https://github.com/Chill-Astro/CAs-OMP-Themes/blob/main/Minima.omp.json)
+
 ---
 
-## Theme Code :
+# #2 Bubbly
 
-- Paste this Code in `~/AppData/Local/Programs/oh-my-posh/themes/Minima-PLUS.omp.json` if on Windows.
-- Alternatively Paste it in  `~/.local/share/oh-my-posh/themes/Minima-PLUS.omp.json` if on Linux.
-- You can Paste it Anywhere like `~/<randomfilepath>/Minima-PLUS.omp.json` on Windows, Linux or MacOS. ( Just Ensure that the Folder is Accessible )
-- If on MacOS, GOOGLE IT!
+A *Modern, Minimal & Universal Theme*, Built for `Nerd Fonts`.
 
-      {
-        "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
-        "blocks": [
-          {
-            "alignment": "left",
-            "newline": false,
-            "segments": [              
-              {
-                "foreground": "white",
-                "style": "plain",
-                "template": "{{ .UserName }}@{{ .HostName }} ",
-                "type": "session"
-              },
-              {
-                "foreground": "cyan",
-                "options": {
-                  "style": "full"
-                },
-                "style": "plain",
-                "template": "{{ .Path }} ",
-                "type": "path"
-              },
-              {
-                "foreground": "blue",
-                "style": "plain",
-                "template": "› in {{ .FormattedMs }} ",
-                "type": "executiontime"
-              },
-              {
-                "foreground": "green",
-                "options": {
-                  "branch_icon": "› "
-                },
-                "template": "{{ .HEAD }} ",
-                "style": "plain",
-                "type": "git"
-              },
-              {
-                "foreground": "white",
-                "foreground_templates": [
-                  "{{ if gt .Code 0 }}red{{ end }}"
-                ],          
-                "properties": {
-                  "always_enabled": true
-                },
-                "style": "plain",
-                "template": "{{ if .Root }}#{{ else }}${{ end }}",
-                "type": "status"
-              }
-            ],
-            "type": "prompt"
-          }
-        ],
-        "final_space": true,
-        "version": 4
-      }
+### Key Features :
+
+- **Made for Color Schemes!** ✅
+- Handles **Root / Administrator** using `Lightning Bolt`! ✅
+- **NO FEATURE CREEP!** Includes `Git Checks`, and `Highlighting Chevron for Errors`. ✅
+
+Download Link : [Bubbly.omp.json](https://github.com/Chill-Astro/CAs-OMP-Themes/blob/main/Bubbly.omp.json)
+
+---
+
+## Getting the Theme :
+
+- Download the Theme File from Source.
+- You can Paste it Anywhere like `~/<randomfilepath>/<theme>.omp.json` on Windows, Linux or MacOS. ( Just Ensure that the Folder is Accessible )
+
+---
   
-## Using this on Windows :
+## Using on Windows :
 
 - Open Powershell Profile ( Replace `notepad` with `code`, `vim` or `nvim` if Preferred ) :
 
@@ -97,13 +50,13 @@ Made for ALL **Terminal Color Schemes**! In Demonstration, `Tokyo Night Storm` i
 
 Change the Path if Needed!
 
-        oh-my-posh --init --shell pwsh --config ~/AppData/Local/Programs/oh-my-posh/themes/Minima-PLUS.omp.json | Invoke-Expression        
+        oh-my-posh --init --shell pwsh --config ~/AppData/Local/Programs/oh-my-posh/themes/<theme>.omp.json | Invoke-Expression        
 
 - Save this and Reload `Powershell Core` or `Windows Powershell`. Enjoy! :)
 
 ---
 
-## Using this on Linux :
+## Using on Linux :
 
 - Open your `.bashrc` ( Replace `nano` with `code`, `vim` or `nvim` if Preferred ) :
 
@@ -113,13 +66,13 @@ Change the Path if Needed!
 
 Change the Path if Needed!
 
-        eval "$(oh-my-posh init bash --config ~/.local/share/oh-my-posh/themes/Minima-PLUS.omp.json)"        
+        eval "$(oh-my-posh init bash --config ~/.local/share/oh-my-posh/themes/<theme>.omp.json)"        
 
 - Save this and Type :
 
         source ~/.bashrc
   
-- Minima is Loaded. Enjoy! :)
+Enjoy! :)
 
 ---
 
@@ -132,8 +85,6 @@ Change the Path if Needed!
 ## Credits :
 
 - [Oh My Posh! by @jandedobbeleer](https://github.com/jandedobbeleer/oh-my-posh) : For Making Oh My Posh!
-- [@Lisa on Pexels](https://www.pexels.com/photo/pink-flowers-photograph-1083822/) : For Wallpaper in Screenshots.
-- [Windows Terminal by the Contributors @microsoft](https://github.com/microsoft/terminal) : Thanks for Replacing Conhost!
 
 ---
 
