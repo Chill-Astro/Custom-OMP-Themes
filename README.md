@@ -36,11 +36,15 @@ Download Link : [Bubbly.omp.json](https://github.com/Chill-Astro/Custom-OMP-Them
 ## Getting the Theme :
 
 - Download the Theme File from Source.
-- You can Paste it Anywhere like `~/<randomfilepath>/<theme>.omp.json` on Windows, Linux or MacOS. ( Just Ensure that the Folder is Accessible )
+- Paste it anywhere like `~/<filepath>/<theme>.omp.json` on Windows, Linux or MacOS.
 
 ---
   
-## Using on Windows :
+## Actually Using The Theme :
+
+<details>
+
+<summary>See Windows Guide</summary>
 
 - Open Powershell Profile ( Replace `notepad` with `code`, `vim` or `nvim` if Preferred ) :
 
@@ -54,9 +58,11 @@ Change the Path if Needed!
 
 - Save this and Reload `Powershell Core` or `Windows Powershell`. Enjoy! :)
 
----
+</details>
 
-## Using on Linux :
+<details>
+
+<summary>See Linux Guide</summary>
 
 - Open your `.bashrc` ( Replace `nano` with `code`, `vim` or `nvim` if Preferred ) :
 
@@ -74,11 +80,15 @@ Change the Path if Needed!
   
 Enjoy! :)
 
----
+</details>
 
-## MacOS
+<details>
+
+<Summary>View MacOS Guide</Summary>
 
 ¯\\\_(ツ)_/¯
+
+</details>
 
 ---
 
